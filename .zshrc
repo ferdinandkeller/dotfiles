@@ -47,6 +47,10 @@ alias j="just"
 alias nd="nix develop"
 # alias for finder
 alias ff="open -a Finder ."
+# alias for claude & home
+alias h="z yuzu-home"
+alias c="claude"
+alias hc="z yuzu-home && claude"
 
 # jujutsu completion
 source <(COMPLETE=zsh jj)
