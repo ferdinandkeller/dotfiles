@@ -1,22 +1,22 @@
 [user]
-    name = Ferdinand Keller
-    email = ferdinand.keller@proton.me
-    signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHsRVs1aIXB6URW2Hlz16DlhHW7hxGju39C/sbh0OYcR
+	name = Ferdinand Keller
+	email = ferdinand.keller@proton.me
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHsRVs1aIXB6URW2Hlz16DlhHW7hxGju39C/sbh0OYcR
 
 [gpg]
-    format = ssh
+	format = ssh
 
 [gpg "ssh"]
-    program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
+	program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
 
 [commit]
-    gpgsign = true
+	gpgsign = true
 [tag]
-    gpgsign = true
+	gpgsign = true
 
 [init]
-    defaultBranch = main
+	defaultBranch = main
 
 [core]
-    editor = hx
-    pager = less -FRX --mouse
+	editor = hx
+	pager = less -FRX --mouse
