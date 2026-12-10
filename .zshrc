@@ -35,9 +35,9 @@ alias j="just"
 # alias for finder
 alias ff="open -a Finder ."
 # alias for claude & home
-alias h="z yuzu-home"
+alias h="cd ~/Documents/yuzu-home"
 alias c="claude"
-alias hc="z yuzu-home && claude"
+alias hc="cd ~/Documents/yuzu-home && claude"
 
 # jujutsu aliases
 alias jja="jj log -r 'all()' --limit=100"
