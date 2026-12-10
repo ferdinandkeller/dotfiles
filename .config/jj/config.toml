@@ -5,7 +5,7 @@ name = "Ferdinand Keller"
 email = "ferdinand.keller@proton.me"
 
 [ui]
-editor = "nvim"
+editor = "hx"
 default-command = "log"
 pager = "less -FRX --mouse"
 

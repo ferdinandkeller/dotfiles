@@ -18,8 +18,7 @@
     defaultBranch = main
 
 [core]
-    # editor = code
-    editor = nvim
+    editor = hx
     pager = less -R --mouse
 
 [url "git@github.com:ferdinandkeller/"]
