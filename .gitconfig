@@ -19,11 +19,4 @@
 
 [core]
     editor = hx
-    pager = less -R --mouse
-
-[url "git@github.com:ferdinandkeller/"]
-    insteadOf = "fk:"
-[url "git@github.com:yuzu-hr/"]
-    insteadOf = "yz:"
-[url "git@github.com:"]
-    insteadOf = "gh:"
+    pager = less -FRX --mouse
