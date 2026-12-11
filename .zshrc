@@ -6,6 +6,9 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 # add 1password SSH socket
 export SSH_AUTH_SOCK="$HOME/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
+# tell the 1Password CLI its app integration is on, so it doesn't read 1Password's settings file,
+# which macOS hides from terminals not granted "Data shared by 1Password"
+export OP_BIOMETRIC_UNLOCK_ENABLED=true
 # export default kubeconfig location
 export KUBECONFIG="./kubeconfig"
 
